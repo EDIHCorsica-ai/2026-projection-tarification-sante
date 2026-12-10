@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reuse this material, please cite it as below."
+title: "EDIH Corsica.ai — 05 — Projection et tarification en santé (fiche d'architecture)"
+authors:
+  - name: "EDIH Corsica.ai"
+license: EUPL-1.2
+repository-code: "https://github.com/EDIHCorsica-ai/2026-projection-tarification-sante"
+version: "1.0.0"
+date-released: "2026-12-10"
