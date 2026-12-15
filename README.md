@@ -4,6 +4,7 @@
 |---|---|
 | **Prototype d'origine** | Prédicteur et tarificateur des remboursements santé — mutuelle santé en Corse (années 3 et 4 du WP3) |
 | **Secteur** | Assurance santé complémentaire |
+| **Prestataire** | QAS |
 | **Période** | 2025 – 2026 |
 | **Forme** | Code exécutable sur données fictives, plus une [fiche d'architecture](docs/fiche-architecture.md) du prototype réel |
 | **Licence** | [EUPL-1.2](LICENSE) |

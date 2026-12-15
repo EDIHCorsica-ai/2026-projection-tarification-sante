@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you reuse this code, please cite it as below."
 title: "EDIH Corsica.ai — 05 Health insurance projection and pricing (projection et tarification en santé)"
 authors:
+  - name: "QAS"
   - name: "EDIH Corsica.ai"
 license: EUPL-1.2
 repository-code: "https://github.com/EDIHCorsica-ai/2026-projection-tarification-sante"
