@@ -156,6 +156,8 @@ Exprimés en valeurs relatives, sans aucune donnée du bénéficiaire. Détail d
 | Contrôle d'exposition | Validé sur 4 exercices sur 4 |
 | Écart des projections à la médiane inter-axes | 100 % à moins de 5 %, 23 sur 30 à moins de 3 % |
 
+En année 3, des modèles d'apprentissage (GLM, forêts aléatoires, gradient boosting) ont aussi été comparés pour prédire le coût net annuel par assuré ; le gradient boosting atteignait environ 85 % de variance expliquée et 7 % d'erreur moyenne. Voir la section « Étapes du prototype » de la [fiche d'architecture](docs/fiche-architecture.md#étapes-du-prototype).
+
 Sur les données fictives, les tests mesurent l'écart entre le chain-ladder et la vérité simulée : il reste sous 3 %.
 
 ## Ce que ce dépôt ne contient pas

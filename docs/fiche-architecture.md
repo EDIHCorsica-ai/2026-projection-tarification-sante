@@ -15,6 +15,13 @@ Cette fiche fait partie du [canon de code public de l'EDIH Corsica.ai](https://g
 
 Projeter les remboursements d'un portefeuille santé à un et deux ans, sur plusieurs axes, et en déduire une prime pure stable par profil d'assuré, y compris sur les cellules de faible effectif, à partir des fichiers de prestations et d'effectifs que l'organisme produit déjà.
 
+## Étapes du prototype
+
+Le prototype a été construit en deux temps, par le même prestataire :
+
+- **Année 3 (2024 – 2025) — modélisation exploratoire.** Sur des données de remboursement pseudonymisées avant transmission, trois familles de modèles ont été comparées pour estimer le coût net annuel par assuré : GLM (Poisson / Gamma), forêts aléatoires et gradient boosting. Le gradient boosting a donné les meilleurs résultats intermédiaires : environ 85 % de variance expliquée et une erreur moyenne de 7 % (livrable D3.3).
+- **Année 4 (2025 – 2026) — outil livré.** Le prototype final, décrit ci-dessous, privilégie des méthodes actuarielles explicables et contrôlables par les équipes de la mutuelle : exposition en années-personnes, chain-ladder, trois méthodes de projection (fréquence × coût moyen, régression Ridge, tendance annuelle) et tarification par crédibilité.
+
 ## Chaîne de traitement
 
 ```mermaid
